@@ -1,1 +1,1 @@
-This is a survival mode maps about surviving in the earthen cave.
+The survival mode map about surviving in the earthen cave.
